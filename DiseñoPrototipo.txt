@@ -1,0 +1,14 @@
+fase 1: Codificación. Pasar los meses a números usando una matriz de caracteres.
+
+fase 2: Formateo. Eliminar los espacios, los '.' y los ':' para formar números enteros grandes (long long int), 
+añadimos en forma de substrings los números correspondientes a cada linea de 
+texto y almacenamos los enteros que fungen como etiquetas de los incidentes en un vector.
+
+fase 3: Ordenamiento. Etiquetamos las lineas de la bitácora con sus respectivos números de formato,
+almacenamos estos en un vector nuevo (long long int). Al vector nuevo se le aplica el método de ordenamiento de 
+preferencia y ordenamos. Luego, las etiquetas ordenadas del vector se comparan con el vector que contiene las
+lineas de la bitácora etiquetadas almacenando ordenadamente los incidentes según sus respectivas etiquetas en
+el nuevo vector.
+
+fase 4: Reformateo. Del vector nuevo y ordenado se devuelve cada elemento a su 
+formato original invirtiendo la ingeniería de software implementada al principio (codeNcryptor.cpp).
